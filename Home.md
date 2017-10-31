@@ -2,7 +2,7 @@
 
 There are many options for RNA-Seq data analysis, this tool perform seven tools and return the differential expressed genes indicate at least four tools. On this tutorial, we will use the approach implemented by the consexpression software.
 
-Installing the consexpression and other packages
+## Installing the consexpression and other packages
 
 The first thing to to is to install the consexpression tool, which will make all the tools available for you. For this, within command line, type the following command:
 
